@@ -4,11 +4,13 @@
       url: https://www.zotero.org
       nota: ferramenta gratuita para ajudar a coletar, organizar, anotar, citar e compartilhar pesquisas.
 
-- categoria: Artigos científicos
-  links:
     - titulo: "Sci-hub"
       url: https://sci-hub.box
       nota: acesso gratuito a artigos científicos
+      
+    - titulo: "PMC PubMed Central"
+      url: https://pmc.ncbi.nlm.nih.gov
+      nota: repositório gratuito de textos completos de artigos de periódicos das áreas biomédica e de ciências da vida (National Library of Medicine, EUA.
 
 - categoria: Psicologia cognitiva
   links:
@@ -21,9 +23,3 @@
     - titulo: "Thinking fast and slow"
       url: https://www.goodreads.com/book/show/11468377-thinking-fast-and-slow
       nota: Daniel Kahneman
-
-- categoria: Artigos científicos
-  links:
-    - titulo: "PMC PubMed Central"
-      url: https://pmc.ncbi.nlm.nih.gov
-      nota: repositório gratuito de textos completos de artigos de periódicos das áreas biomédica e de ciências da vida (National Library of Medicine, EUA.
