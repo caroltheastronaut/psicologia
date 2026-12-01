@@ -92,18 +92,18 @@ Filósofo, 1732, não pertence a esta época mas foi quem difundiu o termo “Ps
 
 Médico, 460-377 a.c. (século V a.c.)
 
-- **Observação clínica:** observação direta e sistemática de sintomas e experiência clínica para compreender a doença.
-- **Teoria da causa natural:** a doença tem causas naturais. Dieta saudável, exercício físico e estilo de vida saudável eram profilaxia crucial.
-- **Auto-cura:** o corpo humano tem capacidade intrínseca de se auto-recuperar em algumas patologias; o papel do médico é auxiliar nesse processo. Juramento de Hipócrates (princípios éticos e morais na prática clínica):
-  - Dever de tratar os pacientes com empatia e compaixão;
-  - Responsabilidade de manter a confidencialidade das informações dos pacientes;
-  - Obrigação de usar o conhecimento médico para o benefício dos pacientes e evitar prejudicá-los;
-  - Respeito pelos colegas médicos e colaboração no cuidado aos pacientes.
-- **Teoria dos quatro humores:** explicação antiga sobre saúde e personalidade baseada no equilíbrio de 4 fluídos corporais associados à boa saúde humana. Quando um dos fluídos se torna predominante está associado a uma característica de físicas e psicológicas:
-  - **Sangue (ar):** vivacidade, alegria, otimismo, confiança e extroversão → Sanguíneo
-  - **Fleuma (água):** calma, passividade, apatia, timidez, cansaço → Fleumático
-  - **Bile amarela (fogo):** irritabilidade, intensidade, impulsividade e rapidez → Colérico
-  - **Bile negra (terra):** melancolia, tristeza, medo e introversão → Melancólico
+**Observação clínica:** observação direta e sistemática de sintomas e experiência clínica para compreender a doença.
+**Teoria da causa natural:** a doença tem causas naturais. Dieta saudável, exercício físico e estilo de vida saudável eram profilaxia crucial.
+**Auto-cura:** o corpo humano tem capacidade intrínseca de se auto-recuperar em algumas patologias; o papel do médico é auxiliar nesse processo. Juramento de Hipócrates (princípios éticos e morais na prática clínica):
+- Dever de tratar os pacientes com empatia e compaixão;
+- Responsabilidade de manter a confidencialidade das informações dos pacientes;
+- Obrigação de usar o conhecimento médico para o benefício dos pacientes e evitar prejudicá-los;
+- Respeito pelos colegas médicos e colaboração no cuidado aos pacientes.
+**Teoria dos quatro humores:** explicação antiga sobre saúde e personalidade baseada no equilíbrio de 4 fluídos corporais associados à boa saúde humana. Quando um dos fluídos se torna predominante está associado a uma característica de físicas e psicológicas:
+- **Sangue (ar):** vivacidade, alegria, otimismo, confiança e extroversão → Sanguíneo
+- **Fleuma (água):** calma, passividade, apatia, timidez, cansaço → Fleumático
+- **Bile amarela (fogo):** irritabilidade, intensidade, impulsividade e rapidez → Colérico
+- **Bile negra (terra):** melancolia, tristeza, medo e introversão → Melancólico
 
 Mais tarde (século II d.c.) Galeno sistematizou os temperamentos sanguíneo, fleumático, colérico e melancólico.
 
@@ -113,10 +113,10 @@ Filósofo, 469-399 a.c. (século V a.c.)
 
 Importância do conhecimento interno e da autorreflexão. Procura pela verdade e autodescoberta eram essenciais para o desenvolvimento pessoal.
 
-- **Método socrático:** diálogo como forma de descoberta do conhecimento já presente na mente mas obscurecido por opiniões préconcebidas; permite revelar contradições no pensamento.
-  - **1ª parte:** "ironia" (simulação da ignorância). Perguntas sobre o tema proposto que permite desmontar o pensamento até ao "nada sei".
-  - **2ª parte:** "maiêutica (dar luz às ideias conscientes). Surge depois da ironia, quando as questões já prepararam o terreno para o desenvolvimento do pensamento crítico.
-- **Papel da ética na filosofia:** a virtude é o bem supremo; a ignorância a causa do comportamentos errados; não há maldade consciente, o homem erra por falta de conhecimento sobre o que é bom.
+**Método socrático:** diálogo como forma de descoberta do conhecimento já presente na mente mas obscurecido por opiniões préconcebidas; permite revelar contradições no pensamento.
+- **1ª parte:** "ironia" (simulação da ignorância). Perguntas sobre o tema proposto que permite desmontar o pensamento até ao "nada sei".
+- **2ª parte:** "maiêutica (dar luz às ideias conscientes). Surge depois da ironia, quando as questões já prepararam o terreno para o desenvolvimento do pensamento crítico.
+**Papel da ética na filosofia:** a virtude é o bem supremo; a ignorância a causa do comportamentos errados; não há maldade consciente, o homem erra por falta de conhecimento sobre o que é bom.
 
 #### Platão
 
