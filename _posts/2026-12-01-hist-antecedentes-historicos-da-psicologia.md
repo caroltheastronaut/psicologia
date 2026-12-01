@@ -94,11 +94,7 @@ Médico, 460-377 a.c. (século V a.c.)
 
 **Observação clínica:** observação direta e sistemática de sintomas e experiência clínica para compreender a doença.
 **Teoria da causa natural:** a doença tem causas naturais. Dieta saudável, exercício físico e estilo de vida saudável eram profilaxia crucial.
-**Auto-cura:** o corpo humano tem capacidade intrínseca de se auto-recuperar em algumas patologias; o papel do médico é auxiliar nesse processo. Juramento de Hipócrates (princípios éticos e morais na prática clínica):
-Dever de tratar os pacientes com empatia e compaixão;
-Responsabilidade de manter a confidencialidade das informações dos pacientes;
-Obrigação de usar o conhecimento médico para o benefício dos pacientes e evitar prejudicá-los;
-Respeito pelos colegas médicos e colaboração no cuidado aos pacientes.
+**Auto-cura:** o corpo humano tem capacidade intrínseca de se auto-recuperar em algumas patologias; o papel do médico é auxiliar nesse processo. Juramento de Hipócrates (princípios éticos e morais na prática clínica): dever de tratar os pacientes com empatia e compaixão; responsabilidade de manter a confidencialidade das informações dos pacientes; obrigação de usar o conhecimento médico para o benefício dos pacientes e evitar prejudicá-los; respeito pelos colegas médicos e colaboração no cuidado aos pacientes.
 **Teoria dos quatro humores:** explicação antiga sobre saúde e personalidade baseada no equilíbrio de 4 fluídos corporais associados à boa saúde humana. Quando um dos fluídos se torna predominante está associado a uma característica de físicas e psicológicas:
 - **Sangue (ar):** vivacidade, alegria, otimismo, confiança e extroversão → Sanguíneo
 - **Fleuma (água):** calma, passividade, apatia, timidez, cansaço → Fleumático
