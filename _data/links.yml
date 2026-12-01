@@ -1,12 +1,17 @@
-- categoria: História da Psicologia
+- categoria: Artigos científicos
   links:
-    - titulo: "Classics in the History of Psychology"
-      url: https://psychclassics.yorku.ca/
-      nota: Textos originais (Wundt, James…)
-      prof: Prof. X
+    - titulo: "Zotero"
+      url: https://www.zotero.org
+      nota: ferramenta gratuita para ajudar a coletar, organizar, anotar, citar e compartilhar pesquisas.
 
-- categoria: Neurociências
+- categoria: Artigos científicos
   links:
-    - titulo: "Brain Facts"
-      url: https://www.brainfacts.org/
-      nota: Recursos da Society for Neuroscience
+    - titulo: "Sci-hub"
+      url: https://sci-hub.box
+      nota: acesso gratuito a artigos científicos
+
+- categoria: Psicologia cognitiva
+  links:
+    - titulo: "Sinewave Synthesis: Sentences"
+      url: https://www.haskinslaboratories.org/sws-sentences
+      nota: Sinewave Synthesis: Sentences 
