@@ -2,7 +2,7 @@
   links:
     - titulo: "Zotero"
       url: https://www.zotero.org
-      nota: ferramenta gratuita para ajudar a coletar, organizar, anotar, citar e compartilhar pesquisas.
+      nota: ferramenta para ajudar a coletar, organizar, anotar, citar e compartilhar pesquisas
 
     - titulo: "Sci-hub"
       url: https://sci-hub.box
@@ -10,13 +10,13 @@
       
     - titulo: "PMC PubMed Central"
       url: https://pmc.ncbi.nlm.nih.gov
-      nota: repositório gratuito de textos completos de artigos de periódicos das áreas biomédica e de ciências da vida (National Library of Medicine, EUA.
+      nota: repositório gratuito de textos completos de artigos de periódicos das áreas biomédica e de ciências da vida (National Library of Medicine, EUA)
 
 - categoria: Psicologia cognitiva
   links:
     - titulo: "Sinewave Synthesis - Sentences"
       url: https://www.haskinslaboratories.org/sws-sentences
-      nota: Sinewave Synthesis - Sentences 
+      nota: Sinewave Synthesis - Sentences
 
 - categoria: Livros
   links:
