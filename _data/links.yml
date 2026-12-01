@@ -15,3 +15,9 @@
     - titulo: "Sinewave Synthesis: Sentences"
       url: https://www.haskinslaboratories.org/sws-sentences
       nota: Sinewave Synthesis: Sentences 
+
+- categoria: Livros
+  links:
+    - titulo: "Thinking fast and slow"
+      url: https://www.goodreads.com/book/show/11468377-thinking-fast-and-slow
+      nota: Daniel Kahneman
