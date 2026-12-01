@@ -1,8 +1,15 @@
 ---
 layout: page
-title: Links
-permalink: /links/
+title: Recursos
+permalink: /recursos/
 ---
+
+<style>
+  .post-content ul {
+    list-style: none;
+    margin-left: 0;
+  }
+</style>
 
 Recursos organizados por UC.
 
