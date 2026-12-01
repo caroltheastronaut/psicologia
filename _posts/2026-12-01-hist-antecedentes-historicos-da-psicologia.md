@@ -52,7 +52,7 @@ Mais tarde (época medieval), São Tomás de Aquino tento fundir as duas teorias
 
 **Método de estudo:** filosófico com raciocínio lógico.
 
-**Personalidades:** Hipócrates, Sócrates, Platão e Aristóteles
+**Personalidades:** Hipócrates, Sócrates, Platão, Aristóteles
 
 ### Estudo da mente (século XVI - século XIX)
 
@@ -72,13 +72,13 @@ Momento de viragem antropológica: o foco de estudo deixa de ser a alma e passa 
 
 Críticas às metodologias desenvolvidas por Wundt (primeiro laboratório de Psicologia em Leipzig) pela dificuldade em verificar a mente através da introspecção. Começou a estudar-se o comportamento (behaviorismo - John Watson), com perda de interesse na mente e foco no que um organismo faz ou diz por ser mensurável e observável; aspirava-se prever e controlar comportamentos. Rompeu-se com o método da introspecção porque qualquer abordagem científica deve ser verificável por todos (John Watson); experiências devem poder ser replicadas continuamente. Uso do método científico.
 
-**Personalidades:** Watson.
+**Personalidades:** Watson
 
 ### Estudo da mente e do comportamento (século XX)
 
 Dificuldades do behaviorismo: análise de dados do comportamento (nem tudo pode ser explicado pela matemática e estatística); a quantificação precisa de estímulos e respostas; desvanecimento da psicologia (linguagem, memória, experiência consciente, construção de conhecimento, etc). Era necessário combinar o behaviorismo com temas basilares da psicologia mas sem voltar à introspeção. Surge assim a Psicologia cognitiva (recolha de dados do comportamento e dados sobre a mente - ex.: aspectos cognitivos) aliada aos computadores e técnicas de processamento de informação que foram usados como modelos para estudar a mente de forma científica. Na Europa este progresso foi desenvolvido por Piaget e nos EUA com George Miller e Saul Sternberg. Uso do método científico.
 
-**Personalidades:**
+**Personalidades:** Piaget, George Miller, Saul Sternberg
 
 ## Marcos importantes: personalidades influentes e factos históricos
 
