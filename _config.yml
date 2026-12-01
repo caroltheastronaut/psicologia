@@ -1,0 +1,14 @@
+title: Apontamentos de Psicologia
+description: Resumos da licenciatura em Psicologia
+baseurl: "/psicologia"
+url: "https://caroltheastronaut.github.io"
+lang: pt-PT
+timezone: Europe/Lisbon
+
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+minima:
+  date_format: "%d/%m/%Y"
