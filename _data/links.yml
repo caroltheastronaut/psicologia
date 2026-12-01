@@ -18,6 +18,10 @@
       url: https://www.haskinslaboratories.org/sws-sentences
       nota: Sinewave Synthesis - Sentences
 
+    - titulo: "The emotions evoked by video"
+      url: https://s3-us-west-1.amazonaws.com/emogifs/map.html
+      nota: mapa interativo científico sobre as emoções humanas
+
 - categoria: Livros
   links:
     - titulo: "Thinking fast and slow"
