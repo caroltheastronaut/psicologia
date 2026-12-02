@@ -4,9 +4,6 @@ uc: neur
 lp: LP.04.01.02 - Aula prática
 ordem: 2
 ---
-
-## Anatomia (estrutura e funções)
-
 ### Sistema Nervoso — organização
 
 - **Sistema Nervoso Central (SNC)** — matéria desta UC
