@@ -2,6 +2,7 @@
 title: "Anatomia comparada"
 uc: neur
 lp: LP.04.02.02 - Aula prática
+ordem: 6
 ---
 ## Dissecção de cérebro de ovelha
 
