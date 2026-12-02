@@ -1,6 +1,6 @@
 ---
 title: "Perspectiva histórica, âmbito e niveis de análise em neurociências"
-uc: hist
+uc: neur
 lp: LP.04.01.01
 ---
 ## O QUE SÃO AS NEUROCIÊNCIAS
