@@ -1,5 +1,7 @@
 ---
-title: "História da Psicologia – O nascimento e desenvolvimento da Psicologia Científica"
+title: "HIST – O nascimento e desenvolvimento da Psicologia Científica"
+uc: hist
+lp: LP.02.02.01
 ---
 
 ## Introdução
