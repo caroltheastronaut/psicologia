@@ -1,7 +1,7 @@
 ---
 title: "Perspectiva histórica, âmbito e niveis de análise em neurociências"
 uc: neur
-lp: LP.04.01.01
+lp: LP.04.01.01 - Aula teórica
 ---
 ## O que são as neurociências
 
