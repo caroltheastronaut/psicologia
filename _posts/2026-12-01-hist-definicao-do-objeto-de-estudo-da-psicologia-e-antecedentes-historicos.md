@@ -1,5 +1,5 @@
 ---
-title: "HIST – Definição do objeto de estudo da Psicologia e antecedentes históricos"
+title: "Definição do objeto de estudo da Psicologia e antecedentes históricos"
 uc: hist
 lp: LP.02.01.04
 ---
