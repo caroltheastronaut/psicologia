@@ -3,7 +3,7 @@ title: "Perspectiva histórica, âmbito e niveis de análise em neurociências"
 uc: neur
 lp: LP.04.01.01
 ---
-## O QUE SÃO AS NEUROCIÊNCIAS
+## O que são as neurociências
 
 Surgiram em meados dos anos 60.
 
@@ -15,7 +15,7 @@ O âmbito vai da BIOLOGIA MOLECULAR (genes que codificam as proteínas do sistem
 
 Estuda o Sistema Nervoso com foco no Cérebro, mas inclui também a medula espinhal e os nervos. Usa o cérebro humano como foco principal e modelos animais como forma de compreender melhor o cérebro humano.
 
-### PROCESSOS ESTUDADOS
+### Processos estudados
 
 - Perceção (os vários sentidos)
 - Atenção (capacidade de focar)
@@ -25,7 +25,7 @@ Estuda o Sistema Nervoso com foco no Cérebro, mas inclui também a medula espin
 - Raciocínio
 - Tomada de decisão (ponderar opções e escolher caminhos)
 
-## ANTIGUIDADE
+## Antiguidade
 
 ### Papiro Cirúrgico de Edwin Smith (Egipto, século XVII a.C.)
 
@@ -75,7 +75,7 @@ O conhecimento atual resulta sobretudo dos últimos 2 séculos, a partir da conv
 - **Neurofisiologia:** estuda as propriedades bioelétricas do cérebro.
 - **Psicologia/Neuropsicologia:** estuda a organização e os substratos neurais do comportamento, das emoções, da cognição e do pensamento.
 
-## NEUROFISIOLOGIA
+## Neurofisiologia
 
 ### Luigi Galvani
 
@@ -123,13 +123,13 @@ Registou a atividade elétrica cerebral de animais com um galvanómetro. Observo
 - É um método eletrofisiológico que regista a atividade cerebral através de elétrodos colocados na cabeça em pontos definidos.
 - Ferramenta de diagnóstico neurológico e psiquiátrico.
 
-## NEUROANATOMIA
+## Neuroanatomia
 
 **Antes do microscópio composto (século XVIII):** o tecido nervoso era visto como uma glândula (ideia de Galeno) → nervos ocos que transportavam um fluido de espíritos animais.
 
 **Final do século XIX:** o microscópio, juntamente com corantes neuro-histológicos (vindos das indústrias têxtil e fotográfica) aplicados a secções finas do Sistema Nervoso Central, permitiu visualizar células nervosas, os feixes de axónios e as regiões neuronais (Squire et al., 2000).
 
-### DEBATE LOCALIZAÇÃO VS HOLISMO
+### Debate Localização VS Holismo
 
 #### Franz Joseph Gall (final do século XVIII, médico e neuroanatomista alemão)
 
@@ -173,7 +173,7 @@ Visão do conexionismo celular (aperfeiçoamento dos estudos de Hughlings Jackso
 
 Wernicke estudou as afasias e mostrou que diferentes comportamentos dependem de diferentes regiões interligadas por vias neurais específicas. Propôs uma teoria da localização de funções cerebrais e mentais.
 
-### NOÇÕES CONSENSUAIS DE NEUROANATOMIA
+### Noções consensuais da Neuroanatomia
 
 #### Sistema Nervoso
 
@@ -241,7 +241,7 @@ Golgi e Cajal discordaram sobre as espinhas dendríticas (reais ou artefacto da 
 
 → Esta é a doutrina do neurónio, que está correta.
 
-## SINAPSES
+## Sinapses
 
 ### Sherrington (Londres, década de 1890)
 
@@ -259,7 +259,7 @@ Golgi e Cajal discordaram sobre as espinhas dendríticas (reais ou artefacto da 
 
 A questão mais debatida em Neurociências durante o século XX era: a transmissão entre neurónios é elétrica ou química?
 
-## A HIPÓTESE QUÍMICA
+## A hipótese química
 
 ### Otto Loewi (1902)
 
@@ -273,7 +273,7 @@ Como todos os impulsos são iguais, seria a junção entre o nervo e o músculo 
 
 Nasce o conceito de sinapses excitatórias e inibitórias.
 
-## NEUROFARMACOLOGIA
+## Neurofarmacologia
 
 **Definição:** estudo dos efeitos de agentes químicos e medicamentos no SNC.
 
@@ -291,7 +291,7 @@ Seguem-se os fármacos dopaminérgicos e serotoninérgicos (por ex., os antidepr
 
 **Contributo atual:** os neurofarmacologistas descobrem neuroquímicos com ação seletiva sobre enzimas, recetores e transportadores. Estes servem de ferramentas para estudar o cérebro normal e o patológico.
 
-## NEUROEMBRIOLOGIA
+## Neuroembriologia
 
 O desenvolvimento embrionário do Sistema Nervoso é a base para compreender a anatomia e função do Sistema Nervoso adulto.
 
