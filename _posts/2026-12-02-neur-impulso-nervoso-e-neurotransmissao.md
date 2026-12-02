@@ -38,6 +38,8 @@ Sequência:
 
 Com **bainha de mielina**, os iões só passam nos **nodos de Ranvier**, onde estão os canais e as bombas. O impulso parece saltar (**condução saltitante**) e fica mais rápido.
 
+https://youtu.be/oa6rvUJlg7o?is=bdS-Nx154i_WG9sU
+
 #### 1.4 Iões e canais iónicos
 
 A resposta do neurónio depende dos canais nas zonas integrativas do **soma**. Perante um estímulo constante, umas células dão um só potencial de ação, outras sequências de frequência constante e outras sequências que aceleram ou desaceleram. Os canais são **proteínas** de **cinco subunidades** que formam um poro. Tipos:
