@@ -2,6 +2,7 @@
 title: "Definição do objeto de estudo da Psicologia e antecedentes históricos"
 uc: hist
 lp: LP.02.01.04
+ordem: 2
 ---
 
 ## O que é a Psicologia?
