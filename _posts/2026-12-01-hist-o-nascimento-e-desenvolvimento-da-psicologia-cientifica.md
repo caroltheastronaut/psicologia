@@ -2,6 +2,7 @@
 title: "O nascimento e desenvolvimento da Psicologia Científica"
 uc: hist
 lp: LP.02.02.01
+ordem: 3
 ---
 
 ## Introdução
