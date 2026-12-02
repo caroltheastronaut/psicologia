@@ -31,7 +31,7 @@ https://youtu.be/_bPFKDdWlCg?is=NFzmyhoOQmeebOUL
 Sequência:
 
 1. a voltagem oscila até abrir os **canais de sódio dependentes de voltagem**;
-2. o Na⁺ entra rapidamente e a carga fica positiva (**despolarização**);
+2. o Na⁺ (iões de sódio) entra rapidamente e a carga fica positiva (**despolarização**);
 3. abrem os **canais de potássio dependentes de voltagem** e o K⁺ sai, mais devagar (**repolarização**);
 4. a membrana volta a ficar negativa (**período refratário**);
 5. a bomba repõe o repouso e o axónio pode voltar a disparar.
