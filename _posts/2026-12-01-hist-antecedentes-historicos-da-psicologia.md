@@ -1,5 +1,7 @@
 ---
-title: "História da Psicologia – Antecedentes Históricos da Psicologia"
+title: "HIST – Antecedentes Históricos da Psicologia"
+uc: hist
+lp: LP.02.01.01
 ---
 
 ## O que é a Psicologia?
