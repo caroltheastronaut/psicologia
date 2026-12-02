@@ -1,0 +1,40 @@
+- nome: 1.º semestre
+  ucs:
+    - { nome: História da Psicologia, sigla: hist, ects: "5" }
+    - { nome: Neurociências, sigla: neur, ects: "7,5" }
+    - { nome: Psicologia Cognitiva, sigla: pcog, ects: "7,5" }
+    - { nome: Metodologia de Investigação, sigla: minv, ects: "5" }
+    - { nome: Modelos em Psicologia I, sigla: mod1, ects: "5" }
+- nome: 2.º semestre
+  ucs:
+    - { nome: Psicofisiologia, sigla: pfis, ects: "7,5" }
+    - { nome: Psicologia do Desenvolvimento da Infância e Adolescência, sigla: pdia, ects: "7,5" }
+    - { nome: Contributos das Ciências Sociais, sigla: ccso, ects: "5" }
+    - { nome: Ética em Psicologia, sigla: etic, ects: "5" }
+    - { nome: Modelos em Psicologia II, sigla: mod2, ects: "5" }
+- nome: 3.º semestre
+  ucs:
+    - { nome: Psicologia do Desenvolvimento do Adulto e do Idoso, sigla: pdai, ects: "7,5" }
+    - { nome: Psicopatologia da Criança e do Adolescente, sigla: psca, ects: "7,5" }
+    - { nome: Psicologia Social, sigla: psoc, ects: "5" }
+    - { nome: Psicologia da Comunicação e Linguagem, sigla: pscl, ects: "5" }
+    - { nome: Psicologia na Era Digital, sigla: pedg, ects: "5" }
+- nome: 4.º semestre
+  ucs:
+    - { nome: Avaliação Psicológica, sigla: apsi, ects: "7,5" }
+    - { nome: Psicopatologia do Adulto e do Idoso, sigla: psai, ects: "7,5" }
+    - { nome: Estatística, sigla: ests, ects: "5" }
+    - { nome: Psicologia da Inteligência e da Personalidade, sigla: psip, ects: "5" }
+    - { nome: Psicometria, sigla: pcom, ects: "5" }
+- nome: 5.º semestre
+  ucs:
+    - { nome: Psicologia Clínica e da Saúde, sigla: pscs, ects: "7,5" }
+    - { nome: Psicologia da Educação, sigla: psed, ects: "7,5" }
+    - { nome: Psicologia Organizacional e do Trabalho, sigla: psot, ects: "7,5" }
+    - { nome: Empreendedorismo em Psicologia, sigla: emps, ects: "5" }
+    - { nome: Investigação em Psicologia, sigla: inps, ects: "2,5" }
+- nome: 6.º semestre
+  ucs:
+    - { nome: Optativa I, sigla: opt1, ects: "6" }
+    - { nome: Optativa II, sigla: opt2, ects: "6" }
+    - { nome: Trabalho Final de Curso, sigla: trfc, ects: "18" }
