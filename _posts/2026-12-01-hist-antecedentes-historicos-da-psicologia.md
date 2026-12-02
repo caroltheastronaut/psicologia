@@ -1,5 +1,5 @@
 ---
-title: "HIST – Antecedentes Históricos da Psicologia"
+title: "Antecedentes Históricos da Psicologia"
 uc: hist
 lp: LP.02.01.01
 ---
