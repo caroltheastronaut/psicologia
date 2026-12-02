@@ -22,6 +22,8 @@ O cérebro tem **mais de 100 mil milhões de células nervosas**. Os neurónios 
 
 Em repouso, o neurónio não dispara, mas está pronto para o fazer. Há excesso de cargas positivas fora e de cargas negativas dentro. A bicamada lipídica bloqueia a **difusão** (passagem de partículas da maior para a menor concentração) e assim mantém o **potencial de membrana**. As **bombas de sódio-potássio** fazem **transporte ativo**: tiram Na⁺ da célula e metem K⁺, contra o gradiente, gastando **ATP**. O Na⁺ predomina fora e o K⁺ dentro. Daqui resulta o **potencial de repouso**: o interior fica a cerca de **−65 mV**. Controlá-lo é requisito para haver impulsos.
 
+https://youtu.be/_bPFKDdWlCg?is=NFzmyhoOQmeebOUL
+
 #### 1.3 O potencial de ação
 
 **Potencial de ação** = inversão súbita da carga da membrana, de negativa para positiva. Só ocorre se o estímulo atingir o **limiar**. É **"tudo ou nada"**: um estímulo maior não dá um impulso mais forte.
