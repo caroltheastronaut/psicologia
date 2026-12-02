@@ -1,7 +1,7 @@
 ---
 layout: page
 ---
-{% assign resumos = site.posts | where: "uc", page.sigla | sort: "date" %}
+{% assign resumos = site.posts | where: "uc", page.sigla | sort: "ordem", "last" %}
 <p class="post-meta">{{ resumos.size }} resumos</p>
 
 <ul class="post-list">
