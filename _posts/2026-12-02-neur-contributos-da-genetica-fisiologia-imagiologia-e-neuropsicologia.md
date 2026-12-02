@@ -2,6 +2,7 @@
 title: "Contributos da genética, fisiologia, imagiologia e da neuropsicologia"
 uc: neur
 lp: LP.04.02.01 - Aula teórica
+ordem: 4
 ---
 ### Introdução
 
