@@ -1,7 +1,7 @@
 ---
 title: "Investigação em modelos animais"
 uc: neur
-lp: LP.04.02.02
+lp: LP.04.02.02 - Aula teórica
 ---
 ## A investigação com modelos animais permite:
 
