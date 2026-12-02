@@ -4,9 +4,6 @@ uc: neur
 lp: LP.04.03.01 - Aula teórica
 ordem: 7
 ---
-
-## Fundamentos de biologia molecular
-
 A célula é a base de todos os sistemas biológicos e organiza-se em módulos funcionais que se repetem. Até a diversidade das células nervosas deriva de um plano celular básico; por isso, perceber o SN exige perceber a célula.
 
 ### A teoria celular
