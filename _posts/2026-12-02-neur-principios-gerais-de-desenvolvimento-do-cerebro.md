@@ -2,6 +2,7 @@
 title: "Princípios gerais de desenvolvimento do Cérebro"
 uc: neur
 lp: LP.04.01.02 - Aula teórica
+ordem: 3
 ---
 
 ## Desenvolvimento, filogenia e ontogenia
