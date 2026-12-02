@@ -2,6 +2,7 @@
 title: "Anatomia - estrutura e funções"
 uc: neur
 lp: LP.04.01.02 - Aula prática
+ordem: 2
 ---
 
 ## Anatomia (estrutura e funções)
