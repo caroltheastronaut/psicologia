@@ -1,7 +1,7 @@
 ---
 layout: page
 ---
-{% assign resumos = site.posts | where: "uc", page.sigla | sort: "lp" %}
+{% assign resumos = site.posts | where: "uc", page.sigla | reverse %}
 <p class="post-meta">{{ resumos.size }} resumos</p>
 
 <ul class="post-list">
