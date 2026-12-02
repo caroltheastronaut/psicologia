@@ -1,10 +1,10 @@
 ---
-title: "Perspectiva histórica, âmbito e niveis de análise em neurociências"
-uc: hist
+title: "Anatomia - estrutura e funções"
+uc: neur
 lp: LP.04.01.02 - Aula prática
 ---
 
-## ANATOMIA (ESTRUTURA E FUNÇÕES)
+## Anatomia (estrutura e funções)
 
 ### Sistema Nervoso — organização
 
@@ -20,7 +20,7 @@ lp: LP.04.01.02 - Aula prática
     - Parassimpático (rest and digest)
     - Entérico
 
-## ESTRUTURAS DO CÉREBRO (VISTA LATERAL)
+## Estruturas do cérebro (vista lateral)
 
 - Lobo frontal
 - Lobo parietal
@@ -37,7 +37,7 @@ lp: LP.04.01.02 - Aula prática
 - **Cerebelo ("pequeno cérebro"):** crítico para o controlo motor.
 - **Tronco cerebral:** funções vitais como respiração, controlo da temperatura, ritmo cardíaco e pressão arterial.
 
-## HEMISFÉRIOS (VISTA SUPERIOR)
+## Hemisférios (vista superior)
 
 **Fissura longitudinal:** separa os dois hemisférios.
 
@@ -46,7 +46,7 @@ lp: LP.04.01.02 - Aula prática
 
 **Controlo contralateral:** cada hemisfério controla o lado oposto do corpo.
 
-## TERMINOLOGIA E LOCALIZAÇÃO
+## Terminologia e localização
 
 - **Sulco:** depressão à superfície (vale).
 - **Giro:** relevo entre sulcos (altinho).
@@ -62,7 +62,7 @@ Há funções que se podem relacionar com várias áreas. Por exemplo: raciocín
 
 **Região de Broca:** em algumas pessoas pode estar num hemisfério diferente. Só se consegue confirmar a posição (lado esquerdo ou direito) através de uma ressonância magnética ou através de algum sintoma (fala, linguagem). BA 44 + 45.
 
-## LOBO FRONTAL - GIROS E REGIÕES
+## Lobo frontal - giros e regiões
 
 - **Giro pré-central:** entre o sulco central e o pré-central. Principal área motora do córtex. Área motora primária (comandos motores), por exemplo: andar.
 - **Giro frontal superior:** planeamento motor (inclui a área motora suplementar, na face medial).
@@ -73,7 +73,7 @@ O córtex pré-frontal está associado ao controlo executivo e à personalidade 
 
 **Sulco central:** é o sulco mais profundo e contínuo em vista lateral; num corte sagital mantém-se visível em profundidade. À frente dele fica o lobo frontal e, atrás, o parietal.
 
-## LOBO TEMPORAL
+## Lobo temporal
 
 A fissura lateral separa-o do lobo frontal e de parte do parietal.
 
@@ -98,7 +98,7 @@ Cada tipo de afasia tem uma origem anatómica diferente.
 
 **Lateralização da linguagem:** hemisfério esquerdo em cerca de 90% dos destros e 70–80% dos canhotos.
 
-### LOBO TEMPORAL MEDIAL
+### Lobo temporal medial
 
 - **Estruturas:** hipocampo, amígdala, córtex entorrinal e perirrinal e giro para-hipocampal.
 - **Funções:** formação de novas memórias de longo prazo; emoção (amígdala).
@@ -140,7 +140,7 @@ Não se sabe onde fica guardada uma memória específica.
 - Há pessoas com muito amiloide e sem sintomas, por isso o papel causal do amiloide está em debate.
 - O volume cortical diminui no envelhecimento e no Alzheimer.
 
-## LOBO PARIETAL
+## Lobo parietal
 
 Fica atrás do sulco central.
 
@@ -152,7 +152,7 @@ O córtex somatossensorial primário recebe e localiza as sensações do corpo (
 
 **Giro supramarginal (área 40 de Brodmann):** junta os sinais que vêm do giro pós-central com a visão e o equilíbrio. Daí resulta um mapa integrado do corpo no espaço: onde está cada parte do corpo e onde estou eu em relação ao que me rodeia.
 
-## LOBO OCCIPITAL
+## Lobo occipital
 
 Parte posterior (atrás) do cérebro. Associado à visão.
 
@@ -160,7 +160,7 @@ Parte posterior (atrás) do cérebro. Associado à visão.
 
 **Cúneo (áreas 17, 18 e 19 de Brodmann):** contém parte do córtex visual primário (a que processa a metade inferior do campo visual).
 
-## LOBO FRONTAL
+## Lobo frontal
 
 O sulco central separa-o do lobo parietal.
 
@@ -180,7 +180,7 @@ Uma lesão pré-frontal causa dificuldade em planear e controlar o comportamento
 - **Mecanismo provável:** a canábis interfere com o sistema endocanabinoide, que ajuda a regular a maturação do pré-frontal, e pode assim perturbar o seu desenvolvimento. → Hipótese não demonstrada!
 - **Uso medicinal:** a canábis medicinal acrescenta canabinoides ao que o corpo já produz; não corrige uma falta deles.
 
-## HOMÚNCULO
+## Homúnculo
 
 O homúnculo é a representação gráfica do mapa que define as áreas de sensibilidade:
 
@@ -206,7 +206,7 @@ As costas têm uma zona sensorial imprecisa (menos sensorial).
 
 Brodmann dividiu o córtex em 52 áreas com base na citoarquitetura (estrutura microscópica do tecido), em 1909. Muitas áreas coincidem com a organização funcional atual.
 
-### EXERCÍCIO
+### Exercício
 
 Localização e funções das seguintes áreas de Brodmann:
 
