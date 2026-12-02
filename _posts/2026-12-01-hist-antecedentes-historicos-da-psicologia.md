@@ -2,6 +2,7 @@
 title: "Antecedentes Históricos da Psicologia"
 uc: hist
 lp: LP.02.01.01
+ordem: 1
 ---
 
 ## O que é a Psicologia?
