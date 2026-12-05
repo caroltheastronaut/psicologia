@@ -56,6 +56,14 @@ Superior/Médio/Inferior e pré/pós são sempre relativos a uma estrutura de re
 
 Sulcos e giros são marcos para localizar funções (ex.: o sulco frontal inferior serve para localizar a região de Broca). As funções estão no tecido e não no sulco.
 
+**Giro Pré-central:** localiza-se entre o sulco central e o sulco pré-central. Neste giro se localiza a área motora principal do cérebro (córtex motor).
+
+**Giro Frontal Superior:** localiza-se acima do sulco frontal superior.
+
+**Giro Frontal Médio:** localiza-se entre o sulco frontal superior e inferior.
+
+**Giro Frontal Inferior:** localiza-se abaixo do sulco frontal inferior. O giro frontal inferior do hemisfério esquerdo é o centro cortical da palavra falada
+
 **Sistemas sobrepostos:** lobos, giros, sulcos e áreas de Brodmann. Nem sempre coincidem, mas a variabilidade individual é pequena; o padrão geral reconhece-se em qualquer pessoa.
 
 Há funções que se podem relacionar com várias áreas. Por exemplo: raciocínio e memória estão em vários locais do cérebro.
