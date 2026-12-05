@@ -36,7 +36,7 @@ ordem: 2
 - **Tronco cerebral:** funções vitais como respiração, controlo da temperatura, ritmo cardíaco e pressão arterial.
 
 ## Hemisférios (vista superior)
-![Cortes do encéfalo em diferentes espécies]({{ '/assets/images/neur/hemisferios.jpg' | relative_url }})
+![Hemisférios]({{ '/assets/images/neur/hemisferios.jpg' | relative_url }})
 
 **Fissura longitudinal:** separa os dois hemisférios.
 
@@ -46,6 +46,7 @@ ordem: 2
 **Controlo contralateral:** cada hemisfério controla o lado oposto do corpo.
 
 ## Terminologia e localização
+![Sulcos e giros]({{ '/assets/images/neur/sulcos-e-giros.jpg' | relative_url }})
 
 - **Sulco:** depressão à superfície (vale).
 - **Giro:** relevo entre sulcos (altinho).
