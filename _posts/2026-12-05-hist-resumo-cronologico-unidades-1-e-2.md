@@ -135,13 +135,17 @@ Filósofo, 427-347 a.c. (século V a.c.), discípulo de Sócrates; fundador da A
 - **Alma irascível** (THYMOS, coração - virtude é a coragem);
 - **Alma concupiscível** (EPITHYMIA, baixo-ventre - virtude é a temperança;  satisfação dos desejos e impulsos corporais, resulta da moderação dos desejos e da harmonia entre diferentes partes da alma orientada pela razão).
 
-A justiça é a virtude que harmoniza as três. <https://youtu.be/pP53wnoy3Vc?is=J_DAkZ8_WL0hp8WM>
+A justiça é a virtude que harmoniza as três.
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/pP53wnoy3Vc?si=Wzx0n0NTOtFM6Tpd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 **Alegoria da caverna:** metáfora que diz que o ser humano habita numa caverna observando sombras (impressões da realidade fora da caverna - mundo das ideias).
 
 **Alegoria da carruagem alada:** a alma tem três partes: apetitiva (satisfazer necessidades), irascível (várias emoções) e racional (compreensão).
 
-**Idealismo:** acreditava na existência de realidades eternas e imutáveis por detrás do mundo sensível; conhecimento verdadeiro envolve contemplação das ideias e que o mundo que percebemos pelos sentidos é apenas uma sombra imperfeita e mutável das realidades ideais que existem num plano superior, o Mundo das Ideias ou das Formas. As ideias são apenas acessíveis através do intelecto e da razão e não dos sentidos. A alma conheceu as Ideias antes de encarnar e esqueceu-as ao nascer. A filosofia ajuda a recordá-las. <https://youtu.be/BnmpCa3-FYw?is=1676lLFBOd0fSgb0>
+**Idealismo:** acreditava na existência de realidades eternas e imutáveis por detrás do mundo sensível; conhecimento verdadeiro envolve contemplação das ideias e que o mundo que percebemos pelos sentidos é apenas uma sombra imperfeita e mutável das realidades ideais que existem num plano superior, o Mundo das Ideias ou das Formas. As ideias são apenas acessíveis através do intelecto e da razão e não dos sentidos. A alma conheceu as Ideias antes de encarnar e esqueceu-as ao nascer. A filosofia ajuda a recordá-las.
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/BnmpCa3-FYw?si=xEgmuh0gwcPJ0tGk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 #### Aristóteles
 
@@ -287,7 +291,7 @@ Descartes fundou o racionalismo: o conhecimento está dentro da mente humana. As
 
 Valoriza também a **intuição**: saber que algo é verdadeiro por compreensão interior, sem prova empírica.
 
-<https://youtu.be/8UGdAipS4II?si=sc8K4KwWmANW-Ln7>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/8UGdAipS4II?si=Yc7GxfqGBS6ql22k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### Empirismo
 
@@ -301,7 +305,7 @@ Antes, as afirmações científicas justificavam-se pelo raciocínio interno (ex
 
 Em resposta surge o empirismo, que defende que o mundo só se compreende pelos sentidos. O recém-nascido é uma tábua rasa, ou seja, nasce sem conhecimento prévio. John Locke é o empirista mais famoso. Defende que a experiência sensorial dá todo o conhecimento e opõe-se à ideia de Descartes de um conhecimento inato. Outros empiristas: Berkeley, J. S. Mill e Hume. A reter: o empirismo opõe-se ao racionalismo, para o qual o conhecimento vem da razão.
 
-<https://www.youtube.com/watch?v=Ne5NG1sen7M>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Ne5NG1sen7M?si=pnZ0-4vngr2QV6pB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 #### Vários Significados do Empirismo
 
@@ -316,7 +320,7 @@ O empirismo também varia em grau:
 - **Radical** = só vale o conhecimento sensorial e o que não foi experimentado não existe. Só confia no observável, não em provas lógicas por indução.
 - **Lógico (ou positivismo "lógico")** = retira da filosofia todo o conhecimento que não venha dos sentidos. Foi popular na Europa nos anos 1920.
 
-<https://www.youtube.com/watch?v=6KWspI3bw8g>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/6KWspI3bw8g?si=6RyrJnt0bP5kkbYt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 #### O Empirismo na Psicologia
 
@@ -401,7 +405,7 @@ A ciência procura leis que descrevem relações entre fenómenos, não causas �
 
 A sociologia estudaria as leis que governam a sociedade. O comportamento explica-se por investigação / estudos controlados e observação sistemática. Todo o conhecimento deve reduzir-se à experiência e ser verificado por métodos empíricos.
 
-<https://youtu.be/ofmnGmI115E?is=jWY32GHBImETrndK>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ofmnGmI115E?si=Ladn3YbLSAb9Kbgh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 #### Semelhanças entre o Empirismo e o Positivismo
 
@@ -431,7 +435,7 @@ Darwin aplicou esta ideia também às emoções. Por exemplo, reconhecer uma exp
 
 **Obra-chave:** "A Expressão das Emoções no Homem e nos Animais" (1872), com dados de médicos, exploradores, dos próprios filhos e de fotografias. Precursor do estudo da expressão emocional e do comportamento não verbal.
 
-<https://youtu.be/ambANBIHjCI?si=C1d9xMGgyXbfAI18>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ambANBIHjCI?si=BtYuvd82Sq72FbhQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Contributos segundo **Ekman** (2009):
 
@@ -448,7 +452,7 @@ A psicologia evolutiva liga as emoções, os comportamentos e os pensamentos à 
 
 **Psicologia evolucionista** = aplica a teoria de Darwin à mente e estuda a cognição e o comportamento como adaptação a ambientes físicos e sociais em mudança. Reconstrói os problemas que os antepassados enfrentaram e as respostas que desenvolveram. Essas respostas mantêm-se em todas as culturas (mecanismos universais). O comportamento é adaptativo e está programado pelos genes. Estuda as mudanças da mente ao longo da vida, os instintos biológicos e as diferenças individuais. É uma maneira de pensar que se pode aplicar a qualquer tema da psicologia.
 
-<https://youtu.be/BcpB_986wyk?is=oxEIxX2wku_Ralbt>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/BcpB_986wyk?si=fCa9sPiH1Pxw62VT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### Representação esquemática e comparativa das diferentes abordagens
 
