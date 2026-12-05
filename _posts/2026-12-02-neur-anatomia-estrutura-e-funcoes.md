@@ -36,6 +36,7 @@ ordem: 2
 - **Tronco cerebral:** funções vitais como respiração, controlo da temperatura, ritmo cardíaco e pressão arterial.
 
 ## Hemisférios (vista superior)
+![Cortes do encéfalo em diferentes espécies]({{ '/assets/images/neur/hemisferios.jpg' | relative_url }})
 
 **Fissura longitudinal:** separa os dois hemisférios.
 
