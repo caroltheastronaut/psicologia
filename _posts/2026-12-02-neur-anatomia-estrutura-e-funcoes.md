@@ -48,9 +48,9 @@ ordem: 2
 ## Terminologia e localização
 ![Sulcos e giros]({{ '/assets/images/neur/sulcos-e-giros.jpg' | relative_url }})
 
-- **Sulco:** depressão à superfície (vale).
-- **Giro:** relevo entre sulcos (altinho).
-- **Fissura:** sulco muito profundo.
+**Sulco:** depressão à superfície (vale).
+**Giro:** relevo entre sulcos (altinho).
+**Fissura:** sulco muito profundo.
 
 Superior/Médio/Inferior e pré/pós são sempre relativos a uma estrutura de referência.
 
