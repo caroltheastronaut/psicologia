@@ -220,10 +220,13 @@ Brodmann dividiu o córtex em 52 áreas com base na citoarquitetura (estrutura m
 
 ![Áreas de Broadman]({{ '/assets/images/neur/areas-broadman.jpg' | relative_url }})
 
-- **41 e 42:** localizadas no lobo temporal e associadas à audição.
-- **45 e 44:** sobrepõem-se à área de Broca, envolvida no processamento da linguagem nos seres humanos.
-- **1, 2 e 3:n** localizadas na circunvolução pós-central do lobo parietal, correspondentes ao córtex somatossensorial primário.
-- **4:** localizada na circunvolução pré-central do lobo frontal, correspondente ao córtex motor primário.
+**41 e 42:** localizadas no lobo temporal e associadas à audição.
+
+**45 e 44:** sobrepõem-se à área de Broca, envolvida no processamento da linguagem nos seres humanos.
+
+**1, 2 e 3:** localizadas na circunvolução pós-central do lobo parietal, correspondentes ao córtex somatossensorial primário.
+
+**4:** localizada na circunvolução pré-central do lobo frontal, correspondente ao córtex motor primário.
 
 ### Exercício
 
