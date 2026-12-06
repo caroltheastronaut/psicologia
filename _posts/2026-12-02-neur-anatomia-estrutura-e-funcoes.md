@@ -201,6 +201,8 @@ Os mapas podem alterar-se ao longo da vida por lesões ou treino. Ex.: um músic
 
 As costas têm uma zona sensorial imprecisa (menos sensorial).
 
+![Homunculus]({{ '/assets/images/neur/homunculus.jpg' | relative_url }})
+
 **Imagem do homúnculo:**
 
 - Lado somatossensorial (S1) → lado esquerdo do mapa.
@@ -215,6 +217,13 @@ As costas têm uma zona sensorial imprecisa (menos sensorial).
 ## Áreas de Brodmann
 
 Brodmann dividiu o córtex em 52 áreas com base na citoarquitetura (estrutura microscópica do tecido), em 1909. Muitas áreas coincidem com a organização funcional atual.
+
+![Áreas de Broadman]({{ '/assets/images/neur/areas-broadman.jpg' | relative_url }})
+
+- **41 e 42:** localizadas no lobo temporal e associadas à audição.
+- **45 e 44:** sobrepõem-se à área de Broca, envolvida no processamento da linguagem nos seres humanos.
+- **1, 2 e 3:n** localizadas na circunvolução pós-central do lobo parietal, correspondentes ao córtex somatossensorial primário.
+- **4:** localizada na circunvolução pré-central do lobo frontal, correspondente ao córtex motor primário.
 
 ### Exercício
 
