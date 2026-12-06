@@ -312,4 +312,4 @@ No corte axial, a bainha cinza é a massa cinzenta, com os neurónios do córtex
 - V → Camada piramidal interna (ou ganglionar)
 - VI → Camada multiforme (ou fusiforme)
 
-![White matter]({{ '/assets/images/neur/white-matter.jpg' | relative_url }})
+![White matter]({{ '/assets/images/neur/whitematter.jpg' | relative_url }})
