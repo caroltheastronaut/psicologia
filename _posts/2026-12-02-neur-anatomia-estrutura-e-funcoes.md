@@ -72,6 +72,10 @@ Há funções que se podem relacionar com várias áreas. Por exemplo: raciocín
 
 **Região de Broca:** em algumas pessoas pode estar num hemisfério diferente. Só se consegue confirmar a posição (lado esquerdo ou direito) através de uma ressonância magnética ou através de algum sintoma (fala, linguagem). BA 44 + 45.
 
+![Lobos]({{ '/assets/images/neur/lobos.jpg' | relative_url }})
+
+![Áreas]({{ '/assets/images/neur/areas.jpg' | relative_url }})
+
 ## Lobo frontal - giros e regiões
 
 - **Giro pré-central:** entre o sulco central e o pré-central. Principal área motora do córtex. Área motora primária (comandos motores), por exemplo: andar.
@@ -307,3 +311,5 @@ No corte axial, a bainha cinza é a massa cinzenta, com os neurónios do córtex
 - IV → Camada granular interna
 - V → Camada piramidal interna (ou ganglionar)
 - VI → Camada multiforme (ou fusiforme)
+
+![White matter]({{ '/assets/images/neur/white-matter.jpg' | relative_url }})
