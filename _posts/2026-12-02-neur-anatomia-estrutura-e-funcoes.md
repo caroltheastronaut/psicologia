@@ -46,7 +46,7 @@ ordem: 2
 **Controlo contralateral:** cada hemisfério controla o lado oposto do corpo.
 
 ## Terminologia e localização
-![Sulcos e giros]({{ '/assets/images/neur/sulcos-e-giros.jpg' | relative_url }})
+![Sulcos e giros]({{ '/assets/images/neur/sulcos-e-giros-001.jpg' | relative_url }})
 
 **Sulco:** depressão à superfície (vale).
 
