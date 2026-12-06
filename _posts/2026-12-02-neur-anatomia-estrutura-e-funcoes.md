@@ -108,6 +108,19 @@ Cada tipo de afasia tem uma origem anatómica diferente.
 
 **Lateralização da linguagem:** hemisfério esquerdo em cerca de 90% dos destros e 70–80% dos canhotos.
 
+![Sulcos e giros]({{ '/assets/images/neur/sulcos-e-giros-002.jpg' | relative_url }})
+
+**Sulco Temporal Superior:** inicia-se próximo ao pólo temporal e dirige-se para trás paralelamente ao ramo posterior do sulco lateral, terminando no lobo parietal.
+
+**Sulco Temporal Inferior:** paralelo ao sulco temporal superior é geralmente formado por duas ou mais partes descontínuas.
+
+**Giro Temporal Superior:** localiza-se entre o sulco lateral e o sulco temporal superior.
+
+**Giro Temporal Médio:** localiza-se entre os sulcos temporal superior e o temporal inferior.
+
+**Giro Temporal Inferior:** localiza-se abaixo do sulco temporal inferior e se limita com o sulco occípito-temporal.
+Afastando-se os lábios do sulco lateral, aparece o seu assoalho, que é parte do giro temporal superior. A porção superior deste assoalho é atravessada por pequenos giros transversais, os giros temporais transversos, dos quais o mais evidente é o giro temporal transverso anterior. Esse é importante pois se localiza o centro cortical da audição.
+
 ### Lobo temporal medial
 
 - **Estruturas:** hipocampo, amígdala, córtex entorrinal e perirrinal e giro para-hipocampal.
@@ -162,6 +175,20 @@ O córtex somatossensorial primário recebe e localiza as sensações do corpo (
 
 **Giro supramarginal (área 40 de Brodmann):** junta os sinais que vêm do giro pós-central com a visão e o equilíbrio. Daí resulta um mapa integrado do corpo no espaço: onde está cada parte do corpo e onde estou eu em relação ao que me rodeia.
 
+![Sulcos e giros]({{ '/assets/images/neur/sulcos-e-giros-003.jpg' | relative_url }})
+
+**Sulco Pós-central:** localiza-se posteriormente ao giro pós-central. É paralelo ao sulco central.
+
+**Sulco Intraparietal:** geralmente localiza-se perpendicular ao sulco pós-central (com o qual pode estar unido) e estende-se para trás para terminar no lobo occipital.
+
+Diferentemente dos outros lobos, o lobo parietal apresenta um giro e dois lóbulos:
+
+**Giro Pós-central:** localiza-se entre o sulco central e o sulco pós-central. É no giro pós-central que se localiza uma das mais importantes áreas sensitivas do córtex, a área somestésica.
+
+**Lóbulo Parietal Superior:** localiza-se superiormente ao sulco intra-parietal.
+
+**Lóbulo Parietal Inferior:** localiza-se inferiormente ao sulco intraparietal. Neste, descrevem-se dois giros: o giro supramarginal, curvando em torno da extremidade do ramo posterior do sulco lateral, e o giro angular, curvando em torno da porção terminal e ascendente do sulco temporal superior.
+
 ## Lobo occipital
 
 Parte posterior (atrás) do cérebro. Associado à visão.
@@ -169,6 +196,16 @@ Parte posterior (atrás) do cérebro. Associado à visão.
 **Mapa retinotópico:** está no córtex visual primário (V1, área 17 de Brodmann), nas margens do sulco calcarino, onde cada ponto da retina corresponde a um ponto do córtex.
 
 **Cúneo (áreas 17, 18 e 19 de Brodmann):** contém parte do córtex visual primário (a que processa a metade inferior do campo visual).
+
+![Sulcos e giros]({{ '/assets/images/neur/sulcos-e-giros-004.jpg' | relative_url }})
+
+**Sulco Calcarino:** inicia-se abaixo do esplênio do corpo caloso e tem um trajeto arqueado em direção ao pólo occipital. Nos lábios do sulco calcarino localiza-se o centro cortical da visão.
+
+**Sulco parieto-occipital:** é o sulco que separa o lobo occipital do lobo parietal.
+
+**Cúneos:** localiza-se entre o sulco parieto-occipital e o sulco calcarino. É um giro complexo de forma triangular. Adiante do cúneos, no lobo parietal, temos o pré-cúneos.
+
+**Giro Occipito-temporal Medial:** localiza-se abaixo do sulco calcarino. Esse giro continua anteriormente com o giro para-hipocampal, do lobo temporal.
 
 ## Lobo frontal
 
