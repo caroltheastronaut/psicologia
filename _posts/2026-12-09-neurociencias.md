@@ -2,8 +2,6 @@
 title: "Neurociências"
 ---
 
-Matéria das oito leituras pela ordem dos PDFs, com as aulas teóricas integradas em cada tema e as aulas práticas no fim.
-
 ## Perspectiva histórica, âmbito e níveis de análise em neurociências
 
 ### Introdução
