@@ -12,7 +12,3 @@ plugins:
 
 minima:
   date_format: "%d/%m/%Y"
-
-header_pages:
-  - about.md
-  - links.md
