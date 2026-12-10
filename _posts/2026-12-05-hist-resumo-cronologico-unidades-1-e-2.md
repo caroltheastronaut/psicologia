@@ -1,8 +1,5 @@
 ---
-title: "Resumo cronológico (Unidades 1 e 2)"
-uc: hist
-lp: LP.02.01.01, LP.02.01.04, LP.02.02.01, LP.02.02.04
-ordem: 1
+title: "História da Psicologia"
 ---
 ## O que é a Psicologia?
 
