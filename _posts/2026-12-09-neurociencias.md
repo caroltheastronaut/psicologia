@@ -922,7 +922,9 @@ O **corpo caloso** é o principal feixe de fibras que liga os hemisférios e per
 
 *[Figura: Paradigma split-brain]*
 
+
 ---
+
 
 ## Eletrofisiologia e Potenciais Evocados
 
